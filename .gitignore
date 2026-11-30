@@ -1,0 +1,34 @@
+# Unity'nin ürettiği klasörler (her açılışta yeniden oluşturulur)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio / Rider önbellekleri
+.vs/
+.idea/
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.user
+*.userprefs
+*.unityproj
+
+# Derleme çıktıları
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
