@@ -10,6 +10,11 @@
 /[Rr]ecordings/
 
 # Visual Studio / Rider önbellekleri
+# Unity bu proje dosyalarını kod düzenleyici açılınca kendisi üretir
+*.csproj
+*.sln
+*.suo
+*.tmp
 .vs/
 .idea/
 *.pidb
